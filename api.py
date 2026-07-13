@@ -4,8 +4,6 @@ import time
 import pandas as pd
 from fastapi import FastAPI
 
-
-
 async def fetch_cat(url_D):
     async with aiohttp.ClientSession() as session:
 
@@ -43,14 +41,9 @@ async def main():
     )
     combined_df = pd.concat([cat, dog], ignore_index=True)
     return combined_df.to_dict(orient="records")
-    # print(combined_df["url"][0])
-    # print(time.ctime())
+   
 
 
-# @app.get("/")
-# async def home():
-#     return {"message": "Welcome to my API!"}
-    
 
 
     
