@@ -32,7 +32,8 @@ async def fetch_dog(url_D):
         return df_data 
         
 app = FastAPI()
-@app.get("/main")    
+# @app.get("/main")    
+@app.get("/")    
 
 async def main():
     # print(time.ctime())
@@ -44,7 +45,11 @@ async def main():
     return combined_df.to_dict(orient="records")
     # print(combined_df["url"][0])
     # print(time.ctime())
-  
+
+
+# @app.get("/")
+# async def home():
+#     return {"message": "Welcome to my API!"}
     
 
 
