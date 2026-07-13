@@ -38,7 +38,6 @@ This project was built as a learning exercise to understand:
 SyncBridge/
 │
 ├── api.py
-├── main.py
 ├── services/
 ├── models/
 ├── config/
